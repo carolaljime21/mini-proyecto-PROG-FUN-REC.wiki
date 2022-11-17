@@ -1,7 +1,9 @@
 MINI PROYECTO
 
 Nombre: Carolina de los Angeles Alvarado Jimenez
+
 Materia: Programacion funcional y reactiva
+
 Tema: Integraion con metodos de simpson
 
 | SIMPSON 1/3 | SIMPSON COMPUESTA | SIMPSON EXTENDIDA |
